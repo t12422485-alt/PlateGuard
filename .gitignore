@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# 資料/模型（體積大，不進 git）
+*.pt
+*.onnx
+datasets/
+runs/
+
+# 環境與密鑰
+.env
+.env.*
+!.env.example
+
+# 編輯器 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
