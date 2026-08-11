@@ -2,6 +2,24 @@
 
 PlateGuard 是一套社區車輛車牌辨識與通行管理系統。系統提供警衛端圖片上傳辨識介面，以及管理者後台，透過 YOLO、EasyOCR 與 PostgreSQL 車輛資料庫判斷車輛是否可通行。
 
+## 系統畫面
+
+### 警衛端
+
+![警衛端](docs/images/guard-dashboard.png)
+
+### 車牌辨識結果
+
+![辨識結果](docs/images/recognition-result.png)
+
+### 後台管理
+
+![後台管理](docs/images/admin-dashboard.png)
+
+## 操作 Demo
+
+![操作 Demo](docs/images/plateguard-demo.gif)
+
 ## 專案簡介
 
 警衛可上傳車輛照片，由系統偵測並辨識車牌，再查詢 `vehicles` 資料表，顯示車主、車輛類型、名單狀態與通行結果。管理者可在後台管理白名單與黑名單車輛資料。
